@@ -1,0 +1,11 @@
+{
+  "name": "mutark-swarm",
+  "version": "0.1.0",
+  "description": "Mutark 自研多 Agent Swarm 协作插件（含蜂巢留言板、成员调度与可视化面板）",
+  "author": {
+    "name": "MikhailTail",
+    "url": "https://github.com/MikhailTail/swarm"
+  },
+  "keywords": ["mutark", "swarm", "multi-agent", "collaboration"],
+  "skills": ["./skills"]
+}
