@@ -1,0 +1,14 @@
+{
+  "name": "mikhailtail-swarm",
+  "ownerName": "MikhailTail",
+  "plugins": [
+    {
+      "name": "swarm",
+      "source": "./",
+      "description": "通用多 Agent Swarm 协作插件（含 Swarm 协作技能、运行时调度与蜂巢可视化源码）",
+      "category": "collaboration",
+      "tags": ["swarm", "multi-agent", "cc-haha", "claude-code", "mutark"],
+      "strict": true
+    }
+  ]
+}

@@ -1,11 +1,11 @@
 {
-  "name": "mutark-swarm",
+  "name": "swarm",
   "version": "0.1.0",
-  "description": "Mutark 自研多 Agent Swarm 协作插件（含蜂巢留言板、成员调度与可视化面板）",
+  "description": "通用多 Agent Swarm 协作插件（含 Swarm 协作技能、运行时调度与蜂巢可视化源码），兼容 cc-haha / Claude Code / Mutark",
   "author": {
     "name": "MikhailTail",
     "url": "https://github.com/MikhailTail/swarm"
   },
-  "keywords": ["mutark", "swarm", "multi-agent", "collaboration"],
+  "keywords": ["swarm", "multi-agent", "collaboration", "cc-haha", "claude-code", "mutark"],
   "skills": ["./skills"]
 }
